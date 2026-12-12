@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "title": "Demo catalog",
+  "series": [
+    { "id": "sintel", "title": "Sintel", "cover": "sintel/cover.jpg", "url": "sintel/series.json" }
+  ]
+}

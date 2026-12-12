@@ -63,5 +63,16 @@ cat > "$OUT/series.json" <<EOF
 }
 EOF
 
+# The demo catalog lists the demo series. Relative URLs resolve against the catalog URL.
+cat > catalog.json <<EOF
+{
+  "version": 1,
+  "title": "Demo catalog",
+  "series": [
+    { "id": "sintel", "title": "Sintel", "cover": "sintel/cover.jpg", "url": "sintel/series.json" }
+  ]
+}
+EOF
+
 echo "Done: $OUT/series.json ($BASE_URL_NOTE)"
 du -sh "$OUT"
