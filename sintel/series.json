@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "title": "Sintel",
+  "description": "A lonely warrior searches for the dragon she lost. Demo series for the player app.",
+  "cover": "cover.jpg",
+  "orientation": "vertical",
+  "credits": "Sintel by the Blender Foundation (durian.blender.org), CC BY 3.0. Cropped to 9:16 and split into episodes.",
+  "episodes": [
+    { "id": "ep1", "title": "Episode 1", "url": "ep1/index.m3u8", "thumbnail": "ep1/thumb.jpg", "duration": 89 },
+    { "id": "ep2", "title": "Episode 2", "url": "ep2/index.m3u8", "thumbnail": "ep2/thumb.jpg", "duration": 89 },
+    { "id": "ep3", "title": "Episode 3", "url": "ep3/index.m3u8", "thumbnail": "ep3/thumb.jpg", "duration": 89 },
+    { "id": "ep4", "title": "Episode 4", "url": "ep4/index.m3u8", "thumbnail": "ep4/thumb.jpg", "duration": 89 },
+    { "id": "ep5", "title": "Episode 5", "url": "ep5/index.m3u8", "thumbnail": "ep5/thumb.jpg", "duration": 89 },
+    { "id": "ep6", "title": "Episode 6", "url": "ep6/index.m3u8", "thumbnail": "ep6/thumb.jpg", "duration": 89 },
+    { "id": "ep7", "title": "Episode 7", "url": "ep7/index.m3u8", "thumbnail": "ep7/thumb.jpg", "duration": 89 },
+    { "id": "ep8", "title": "Episode 8", "url": "ep8/index.m3u8", "thumbnail": "ep8/thumb.jpg", "duration": 89 },
+    { "id": "ep9", "title": "Episode 9", "url": "ep9/index.m3u8", "thumbnail": "ep9/thumb.jpg", "duration": 89 },
+    { "id": "ep10", "title": "Episode 10", "url": "ep10/index.m3u8", "thumbnail": "ep10/thumb.jpg", "duration": 89 }
+  ]
+}
